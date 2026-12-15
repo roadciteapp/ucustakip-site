@@ -31,4 +31,6 @@ Yayın adresi: <https://roadciteapp.github.io/ucustakip-site>
 
 ## İletişim
 
+Geliştirici: Furkan TORAMAN
+
 roadcite.app@gmail.com
